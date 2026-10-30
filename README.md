@@ -1,8 +1,8 @@
-👋 Hi there! I'm Juan Luis Ovalle, a 19-year-old enthusiast passionate about Artificial Intelligence and continuous learning. I am driven by curiosity and the desire to explore the endless possibilities that AI offers.
+👋 Hi there! I'm Juan Luis Ovalle, 20-year-old enthusiast passionate about Artificial Intelligence and continuous learning. I am driven by curiosity and the desire to explore the endless possibilities that AI offers.
 
 About Me
 
-Age: 19
+Age: 20
 
 Interests: Artificial Intelligence, Machine Learning, Deep Learning, Data Science
 
